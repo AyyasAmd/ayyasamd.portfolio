@@ -1,0 +1,26 @@
+{
+  "name": "Ayyas Ahmed",
+  "role": "Full-stack developer",
+  "tagline": "I build complete web applications, from database to interface.",
+  "location": "Kandy, Sri Lanka",
+  "availability": "Open to a software engineering internship.",
+  "email": "ayyasahmed54@gmail.com",
+  "phone": "+94 78 975 6051",
+  "phoneHref": "+94789756051",
+  "linkedin": "https://linkedin.com/in/ayyas-ahmed-b98893318",
+  "github": "https://github.com/AyyasAmd",
+  "resume": "Ayyas_Ahmed_CV.pdf",
+  "photo": "profile.jpeg",
+  "about": [
+    "I'm a Software Engineering undergraduate at Esoft University, Kandy, graduating with First Class Honours in 2026. I build full-stack web applications with React, Node.js, Express, MongoDB, PHP, and ASP.NET MVC.",
+    "My work covers the path from database schema and REST APIs to responsive interfaces and role-based access. I care about clean code, clear workflows, and software that makes everyday tasks easier.",
+    "I'm looking for a software engineering internship where I can contribute to a real product, work with an experienced team, and keep learning in production."
+  ],
+  "facts": [
+    { "label": "Studying", "value": "BEng (Hons) Software Engineering" },
+    { "label": "Graduating", "value": "2026, First Class" },
+    { "label": "Based in", "value": "Kandy, Sri Lanka" },
+    { "label": "Focus", "value": "Full-stack web applications" },
+    { "label": "Availability", "value": "Open to internship" }
+  ]
+}

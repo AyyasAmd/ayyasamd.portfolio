@@ -1,0 +1,33 @@
+[
+  {
+    "group": "Frontend",
+    "items": ["React.js", "HTML", "CSS", "Bootstrap", "Tailwind CSS"]
+  },
+  {
+    "group": "Backend",
+    "items": ["Node.js", "Express.js", "PHP", "ASP.NET MVC"]
+  },
+  {
+    "group": "Languages",
+    "items": ["JavaScript", "Python", "C#", "C++", "PHP"]
+  },
+  {
+    "group": "Databases",
+    "items": ["MongoDB", "MySQL", "SQL Server"]
+  },
+  {
+    "group": "Tools",
+    "items": ["Git", "GitHub"]
+  },
+  {
+    "group": "Working style",
+    "items": [
+      "Team collaboration",
+      "Communication",
+      "Problem solving",
+      "Critical thinking",
+      "Fast learning",
+      "Multitasking"
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "slug": "doctoraid",
+    "title": "DoctorAid",
+    "subtitle": "Patient management system",
+    "year": "2026",
+    "motif": "records",
+    "cover": "",
+    "summary": "A MERN platform that brings appointments, medical records, prescriptions, billing, and pharmacy inventory into one role-based system.",
+    "role": "Full-stack developer",
+    "timeline": "2026",
+    "team": "",
+    "stack": ["React", "Node.js", "Express", "MongoDB", "REST API"],
+    "links": { "demo": "", "repo": "" },
+    "problem": "DoctorAid was built to bring appointments, medical records, prescriptions, billing, and dispensary stock into one system, so staff can manage a patient's visit without moving between disconnected tools.",
+    "features": [
+      "Appointment scheduling and patient records",
+      "Electronic medical records and digital prescriptions",
+      "Billing and pharmacy inventory management",
+      "Real-time communication between staff",
+      "Role-based access control and automated workflows"
+    ],
+    "architecture": "React client, Node.js and Express REST API, MongoDB data store, and role-based access across clinical, billing, and inventory functions.",
+    "diagram": "",
+    "decisions": [],
+    "challenges": [],
+    "result": "Improved patient record accessibility and streamlined dispensary operations by centralizing the visit workflow.",
+    "next": [
+      "Add automated tests around appointment, billing, and stock transitions",
+      "Add audit logging for record changes",
+      "Deploy with monitoring and backups"
+    ],
+    "learned": [
+      "Modelling a multi-role workflow where clinical, billing, and inventory data depend on the same patient record."
+    ],
+    "gallery": []
+  },
+  {
+    "slug": "islandlink",
+    "title": "IslandLink",
+    "subtitle": "Sales distribution management system",
+    "year": "2026",
+    "motif": "routes",
+    "cover": "",
+    "summary": "A PHP and MySQL system for orders, inventory, delivery, invoicing, and reporting across multiple distribution centers.",
+    "role": "Full-stack developer",
+    "timeline": "2026",
+    "team": "",
+    "stack": ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
+    "links": { "demo": "", "repo": "" },
+    "problem": "Distribution teams needed one place to process orders, track stock, manage deliveries, raise invoices, and see what was happening across distribution centers.",
+    "features": [
+      "Order processing and fulfilment",
+      "Inventory tracking across distribution centers",
+      "Delivery management",
+      "Invoicing and reporting",
+      "Real-time stock and order visibility"
+    ],
+    "architecture": "PHP server-rendered application with a MySQL relational schema for orders, stock, deliveries, invoices, and distribution centers.",
+    "diagram": "",
+    "decisions": [],
+    "challenges": [],
+    "result": "Centralized distribution workflows and gave staff real-time visibility into stock and order status across centers.",
+    "next": [
+      "Add automated low-stock alerts",
+      "Add role-based audit trails",
+      "Add exportable management reports"
+    ],
+    "learned": [
+      "Designing relational data flows for orders, stock, delivery, and invoicing."
+    ],
+    "gallery": []
+  },
+  {
+    "slug": "unimanage",
+    "title": "UniManage",
+    "subtitle": "University course management system",
+    "year": "2026",
+    "motif": "courses",
+    "cover": "",
+    "summary": "An ASP.NET MVC and SQL Server platform for courses, enrollments, assignments, grading, messaging, and reporting.",
+    "role": "Full-stack developer",
+    "timeline": "2026",
+    "team": "",
+    "stack": ["ASP.NET MVC", "C#", "SQL Server", "Razor"],
+    "links": { "demo": "", "repo": "" },
+    "problem": "Students, lecturers, and administrators needed a single academic workspace for courses, enrollments, assignments, grades, messages, and reports.",
+    "features": [
+      "Course management",
+      "Student enrollments",
+      "Assignment submissions and grading",
+      "Messaging between students and lecturers",
+      "Reporting for administrators",
+      "Role-based access and secure authentication"
+    ],
+    "architecture": "ASP.NET MVC controllers and Razor views in C#, backed by SQL Server and role-based authentication for students, lecturers, and administrators.",
+    "diagram": "",
+    "decisions": [],
+    "challenges": [],
+    "result": "Improved academic workflow efficiency by centralizing course, enrollment, grading, and reporting tasks.",
+    "next": [
+      "Add timetable integration",
+      "Add notification emails",
+      "Add automated backups and audit logs"
+    ],
+    "learned": [
+      "Building role-specific views and permissions in an MVC application."
+    ],
+    "gallery": []
+  }
+]

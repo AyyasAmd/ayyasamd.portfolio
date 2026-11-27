@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ayyasamd.github.io/ayyasamd.portfolio/sitemap.xml
